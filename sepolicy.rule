@@ -1,0 +1,2 @@
+dontaudit priv_app proc_perfmgr dir search
+dontaudit priv_app proc_perfmgr file { getattr read open ioctl }
